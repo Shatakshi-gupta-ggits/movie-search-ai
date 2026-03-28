@@ -1,5 +1,5 @@
 """
-🎬 Cinematic Semantic Search
+ Cinematic Semantic Search
 Uses Ollama (bge-large for embeddings + llama3:70b / mistral for explanations)
 pip install ollama numpy pandas scikit-learn
 """
@@ -225,7 +225,7 @@ def build_corpus_embeddings(movies: list[dict]) -> tuple[np.ndarray, list[dict]]
             embeddings.append(emb)
             valid_movies.append(m)
         if (i + 1) % 20 == 0:
-            print(f"  ✓ {i+1}/{len(movies)} done…")
+            print(f"   {i+1}/{len(movies)} done…")
         time.sleep(0.05)
     print(f" Embedded {len(valid_movies)} movies")
     return np.array(embeddings, dtype=np.float32), valid_movies
@@ -277,7 +277,7 @@ Your job is to write a rich, enthusiastic, and insightful recommendation respons
 - Add a personal critic-like tone — be opinionated, passionate, and specific
 - If two films share a thematic thread, point that out
 
-Format your response with each movie as a section header like: 🎬 **1. [Title] ([Year])**
+Format your response with each movie as a section header like:  **1. [Title] ([Year])**
 Then write 3-5 sentences of rich explanation below it.
 
 End with a short "Curator's Pick" paragraph recommending which one to watch first and why.
@@ -304,7 +304,7 @@ def score_label(score: float) -> str:
     if score >= 0.82:  return "🔥 Exceptional Match"
     if score >= 0.72:  return "-> Strong Match"
     if score >= 0.60:  return "○ Good Match"
-    return "△ Partial Match"
+    return " Partial Match"
 
 def display_results(query: str, results: list[dict], explanation: str):
     W = 72
