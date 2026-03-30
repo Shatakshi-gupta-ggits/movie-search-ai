@@ -143,6 +143,7 @@ ollama pull llama3.1:70b
 python app.py
 ```
 
+
 **Expected Output:**
 ```
 🎬 Starting Movie Search API with Frontend...
