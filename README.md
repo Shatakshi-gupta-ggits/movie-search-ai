@@ -322,7 +322,8 @@ ollama ps
 
 # Test API endpoints
 Invoke-WebRequest -UseBasicParsing http://localhost:8000/health
-```
+```# In a new PowerShell terminal
+ollama serve
 
 ## 📊 Performance
 
@@ -373,7 +374,10 @@ For issues or questions:
 
 ---
 
-**Happy movie hunting! 🎬🍿**#   m o v i e - s e a r c h - a i  
- #   m o v i e - s e a r c h - a i  
- #   m o v i e - s e a r c h - a i  
+**Happy movie hunting! 🎬🍿**#   m o v i e - s e a r c h - a i 
+ 
+ #   m o v i e - s e a r c h - a i 
+ 
+ #   m o v i e - s e a r c h - a i 
+ 
  
